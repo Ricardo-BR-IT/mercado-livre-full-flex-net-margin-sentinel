@@ -1,0 +1,28 @@
+{
+  "slug": "mercado-livre-full-flex-net-margin-sentinel",
+  "name": "Mercado Livre Full-Flex Net-Margin Sentinel",
+  "platform": "mercadolivre",
+  "niche": "Mercado Livre DevCenter App Store • Logistics & Profitability Analytics",
+  "pitch_summary": "Automates real-time net margin calculation by reconciling Mercado Envios Full/Flex shipping subsidies, fixed-cost per-unit penalties, and dynamic tax brackets against actual payout data.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "sync_shipping_subsidy_data",
+    "calculate_real_net_margin",
+    "trigger_repricing_floor_alert"
+  ],
+  "sample_payload": {
+    "item_id": "MLB123456789",
+    "listing_type": "gold_pro",
+    "shipping_mode": "me2",
+    "base_cost_brl": 45.5,
+    "tax_regime": "simples_nacional",
+    "is_full_fulfillment": true,
+    "current_sale_price": 129.9
+  },
+  "scopes": [
+    "read",
+    "write",
+    "offline_access"
+  ],
+  "payment_url": "https://buy.stripe.com/fZu9AVgMF7Cac0s0VJ9N43Z"
+}
